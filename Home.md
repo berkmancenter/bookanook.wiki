@@ -3,6 +3,9 @@ Book a Nook is an open source room reservation tool for libraries.
 **Rooms**
 Rooms are library spaces that are available for use during certain hours (which may vary between rooms and are set by admins). Rooms belong to a specific library location and have attributes associated with them which patrons can use to refine searches. Most rooms can be reserved, although there is also the possibility for admins to create rooms that are discoverable by patrons but cannot be reserved.
 
+Potential enhancements:
+- indicate times when room is not available from reservation creation modal
+
 **Patrons**
 Patrons (library users) are the largest group of users. They have limited privileges. They can create accounts, search for rooms by availability, reserve rooms for set blocks of time, and cancel their own reservations.
 
