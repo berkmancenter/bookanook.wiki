@@ -22,6 +22,7 @@ Potential enhancements:
 - create alternate visualization modes for current room availability and past reservation data, allowing admins to analyze room usage and demand
 
 **API**
+
 Book a Nook has an open API to allow for the development of custom apps, analyses, or visualizations of rooms and activity. This also allows it to potentially interface other social platforms. For example, by integrating with the Meetup API, event organizers could potentially see available library spaces with the right capacity located near them.
 
 
