@@ -15,3 +15,7 @@ The charts are rendered using scripts from `app/javascripts/administrate/charts`
 The canvas_heatmap.js renders all the charts on HTML canvas instead of in the SVG formats. This gives better performance in terms of rendering time. 
 
 The rest of the files render different type of charts - please check the comments on the top of the file for more info on what they render and the interpretation of the axes.  
+
+
+# Implementing Google User
+GoogleUser is the model which corresponds to the user who register through GoogleAuth2. We use `omniauth-google-oauth2` gem for this strategy. The GoogleUser model inherits from User model. User table contains an attribute called type - which is set to GoogleUser in case of registration through GoogleAuth2. This is called Single Table Inheritance (STI). In future, if a student user is to be implemented, please use the same. 
