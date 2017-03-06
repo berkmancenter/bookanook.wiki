@@ -1,0 +1,1 @@
+We have compiled a small [list](https://docs.google.com/document/d/1HkxLfVIkUUVrZG6_VVLq8277MmlzLwT_T95Trz5lMCw/edit?usp=sharing) of potential ideas students can work on during this year's GSoC. It's not an exhaustive list and all new ideas are welcome!
